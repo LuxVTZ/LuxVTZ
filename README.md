@@ -1,7 +1,7 @@
 <!-- 
   Имя: LuxVTZ
   Цель: Портфолио + обучение
-  Стек: C#, Java, JS/TS, Python, C/C++, HTML/CSS, Assembler
+  Стек: C#, Java, JS/TS, Python, C/C++, Go, HTML/CSS, Assembler
   Интересы: Веб, системная разработка, информационная безопасность, пентест
 -->
 
@@ -10,7 +10,7 @@
 
 <p align="center">
   <a href="https://github.com/LuxVTZ">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=500&color=00FFA3&center=true&vCenter=true&width=600&lines=%D0%9E%D1%82+%D0%B2%D0%B5%D0%B1%D0%B0+%D0%B4%D0%BE+%D1%8F%D0%B4%D1%80%D0%B0;+%D0%9E%D1%82+Python+%D0%B4%D0%BE+x86-64;+%D0%91%D0%B5%D0%B7%D0%BE%D0%BF%D0%B0%D1%81%D0%BD%D0%BE%D1%81%D1%82%D1%8C+%D0%BA%D0%B0%D0%BA+%D0%BE%D0%B1%D1%80%D0%B0%D0%B7+%D0%B6%D0%B8%D0%B7%D0%BD%D0%B8" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3500&pause=500&color=00FFA3&center=true&vCenter=true&width=600&lines=%D0%9E%D1%82+%D0%B2%D0%B5%D0%B1%D0%B0+%D0%B4%D0%BE+%D1%8F%D0%B4%D1%80%D0%B0;+%D0%9E%D1%82+Python+%D0%B4%D0%BE+Go+%D0%B8+x86-64;+%D0%91%D0%B5%D0%B7%D0%BE%D0%BF%D0%B0%D1%81%D0%BD%D0%BE%D1%81%D1%82%D1%8C+%D0%BA%D0%B0%D0%BA+%D0%BE%D0%B1%D1%80%D0%B0%D0%B7+%D0%B6%D0%B8%D0%B7%D0%BD%D0%B8" alt="Typing SVG" />
   </a>
 </p>
 
@@ -19,6 +19,7 @@
 ### 🛠️ Технологии и инструменты
 
 <p align="left">
+  <img src="https://img.shields.io/badge/-Go-00ADD8?logo=go&logoColor=white" alt="Go" />
   <img src="https://img.shields.io/badge/-C%23-239120?logo=c-sharp&logoColor=white" alt="C#" />
   <img src="https://img.shields.io/badge/-Java-ED8B00?logo=java&logoColor=white" alt="Java" />
   <img src="https://img.shields.io/badge/-Python-3776AB?logo=python&logoColor=white" alt="Python" />
@@ -41,9 +42,10 @@
 ### 🎯 Чем занимаюсь
 
 - Пишу **full-stack приложения** — от фронтенда до бэкенда и API.
-- Исследую **системное программирование**: взаимодействие с ОС, низкоуровневая оптимизация, утилиты на C/C++.
+- Создаю **высокопроизводительные CLI-утилиты и сервисы на Go и C**.
+- Исследую **системное программирование**: взаимодействие с ОС, низкоуровневая оптимизация, утилиты на C/C++/Go.
 - Изучаю и применяю методы **информационной безопасности**: анализ кода, поиск уязвимостей, безопасная разработка.
-- Создаю **инструменты для автоматизации** и обучения — чтобы упростить жизнь себе и другим разработчикам.
+- Автоматизирую рутину с помощью **скриптов и инструментов** (Python, Go, Bash).
 
 > 💡 Некоторые проекты не публикуются по соображениям конфиденциальности, но я активно создаю **open-source альтернативы** для демонстрации навыков и обмена знаниями.
 
@@ -51,10 +53,11 @@
 
 ### 📂 Что появится здесь скоро
 
-- 🔍 **`ctf-toolkit`** — набор утилит для CTF-соревнований (декодирование, анализ, эксплуатация).
-- ⚙️ **`sysmon-lite`** — мини-монитор системных вызовов на C для Linux.
+- 🚀 **`go-pentest-utils`** — набор утилит на Go для анализа сетевых сервисов и автоматизации пентеста.
+- 🔍 **`ctf-toolkit`** — декодеры, брутфорсеры и анализаторы (Python + Go).
+- ⚙️ **`sysmon-lite`** — мини-монитор системных вызовов на C/Go для Linux.
 - 🕵️ **`vuln-web-demo`** — специально уязвимое веб-приложение с документацией по уязвимостям.
-- 📝 **`dev-journal`** — личный журнал разработчика с Markdown-поддержкой и аутентификацией.
+- 📝 **`dev-journal`** — личный журнал разработчика с Markdown и аутентификацией.
 
 ---
 
