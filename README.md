@@ -1,7 +1,7 @@
 <!-- 
   Имя: LuxVTZ
   Цель: Портфолио + обучение
-  Стек: C#, Java, JS/TS, Python, C/C++, Go, HTML/CSS, Assembler
+  Стек: C#, Java, JS/TS, Python, C/C++, Go, HTML/CSS, Assembler, Rust
   Интересы: Веб, системная разработка, информационная безопасность, пентест
 -->
 
@@ -30,6 +30,7 @@
   <img src="https://img.shields.io/badge/-HTML5-E34F26?logo=html5&logoColor=white" alt="HTML5" />
   <img src="https://img.shields.io/badge/-CSS3-1572B6?logo=css3&logoColor=white" alt="CSS3" />
   <img src="https://img.shields.io/badge/-x86--64-000000?logo=linux&logoColor=white" alt="Assembly" />
+  <img src="https://img.shields.io/badge/-Rust-000000?logo=rust&logoColor=white" alt="Rust" />
 </p>
 
 <p align="left">
